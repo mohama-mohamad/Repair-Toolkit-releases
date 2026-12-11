@@ -1,23 +1,88 @@
 # Repair Toolkit
 
-Safe, undoable maintenance for technicians — one portable Windows program (`RepairToolkit.exe`, no installer).
+**Repairs and tweaks a Windows PC from one portable program — and writes down every change so it can be undone before the PC goes back to the customer.**
 
-## What it does
+[![Latest release](https://img.shields.io/github/v/release/mohama-mohamad/Repair-Toolkit-releases?label=latest%20release&color=0089A7)](https://github.com/mohama-mohamad/Repair-Toolkit-releases/releases/latest)
+[![Platform](https://img.shields.io/badge/platform-Windows%2010%20%2F%2011-0C223E)](#requirements)
+[![Developer](https://img.shields.io/badge/developer-Mohamad%20Mohamad-00C8E6)](https://www.mmouhamad.com/)
 
-- A backup and an undo for every setting it changes, with a written record so a PC can be handed back as it was.
-- Security, Windows Update, startup programs, services, drivers and network pages.
-- Tweaks as on/off switches (switch off = undo), including "Open Command Prompt / PowerShell here" in the right-click menu.
-- Problems & Fixes grouped by application (Autodesk, Office, Adobe, browsers, Store, printers, Windows).
-- Unlock a File: shows what is holding a file and can schedule its deletion at the next restart.
-- Repair scripts with a live console, battery, disk and error reports.
+This repository hosts only the **ready-to-run application** for download. It is not the source
+code repository — the project itself is developed privately and does not live here.
+
+---
+
+## The problem it solves
+
+A technician fixing a customer's PC usually ends up with a trail of half-remembered changes:
+a service disabled here, a registry key edited there, Defender exclusions added and
+forgotten. Nothing tracks what was touched, so the PC either goes back with leftover changes
+or the technician has to remember and reverse each one by hand.
+
+Repair Toolkit backs up the previous value before every change it makes, keeps a written
+journal of all of it, and can undo everything — or just one thing — in a click. Every
+Tweak, service and startup entry is a plain on/off switch: on means applied, off means undone.
+
+## Screenshots
+
+| Problems grouped by application | Tweaks as on/off switches |
+|:---:|:---:|
+| ![Problems & Fixes](screenshots/problems.png) | ![Tweaks](screenshots/tweaks.png) |
+
+| Safety & Undo | Security & Protection |
+|:---:|:---:|
+| ![Safety & Undo](screenshots/safety.png) | ![Security](screenshots/security.png) |
+
+| Unlock a File | Quick Scripts |
+|:---:|:---:|
+| ![Unlock a File](screenshots/unlock.png) | ![Quick Scripts](screenshots/scripts.png) |
+
+| About |
+|:---:|
+| ![About](screenshots/about.png) |
+
+## Features
+
+- **Backup and undo for every change** — the previous value is saved first, a journal records
+  what changed and when, and **Undo all my changes** reverses everything in one step.
+- **Problems & Fixes by application** — specific, documented fixes for Autodesk, Office, Adobe,
+  browsers, the Microsoft Store, printers and Windows itself, each with its own tab and one-click
+  actions instead of a generic troubleshooter.
+- **Tweaks as switches** — System, Explorer, Taskbar, Privacy, Performance, Security and Desktop
+  icon tweaks, including adding "Open Command Prompt / PowerShell here" to the right-click menu.
+  Switching a tweak off undoes it.
+- **Services and startup programs as switches** — enable or disable any service or startup entry
+  with one toggle, with Start/Stop and startup-type controls alongside for finer control.
+- **Unlock a File** — for a file or folder that refuses to delete, even after a restart: shows
+  which program is holding it and can schedule its deletion for the next boot.
+- **Security & Windows Update controls** — real-time protection, memory integrity, driver-update
+  blocking and permanent update pauses, each as a switch with the change explained before it is
+  applied.
+- **Quick Scripts with a live console** — repair, network, disk, activation and cleanup scripts
+  that run in the app and stream their own output.
+- **Battery, disk, error and handover reports** — a restore point, a self-test of the backup
+  system, and a printable handover report with shop name and ticket number.
+- **Signed automatic updates** — the app checks for new releases in the background and installs
+  them silently; only a release signed with the developer's private key is ever accepted.
 
 ## Download
 
-Get `RepairToolkit.exe` from the [latest release](../../releases/latest). Windows 10/11, 64-bit. Run it as administrator for changes that need it.
+Get the latest version from the **[Releases page](https://github.com/mohama-mohamad/Repair-Toolkit-releases/releases/latest)**:
+
+- `RepairToolkit.exe` — the desktop application.
+
+No installer is required — download and run. Some pages (services, Defender, registry tweaks)
+need administrator rights; the app asks when it does. The app keeps itself updated afterward.
+
+## Requirements
+
+Windows 10 or 11, 64-bit.
 
 ## Updates
 
-The program can update itself quietly. Every release ships `update.txt` (version and SHA-256 of the exe) and `update.sig`, a signature of that manifest. The app contains only the public half of the signing key and installs an update only when the signature and hash both verify. Turn it off in About, or by placing a file named `no-auto-update.txt` beside the exe.
+Every release ships `update.txt` (version and SHA-256 of the exe) and `update.sig`, a signature
+of that manifest. The app contains only the public half of the signing key and installs an
+update only when the signature and hash both verify. Turn it off in **About**, or by placing a
+file named `no-auto-update.txt` beside the exe.
 
 To check a download yourself:
 
@@ -27,11 +92,14 @@ To check a download yourself:
 
 The value must match the `file RepairToolkit.exe` line in `update.txt`.
 
-## Screenshots
+## Good to know
 
-| | |
-|---|---|
-| ![Tweaks](screenshots/tweaks.png) | ![Problems & Fixes](screenshots/problems.png) |
-| ![Unlock a File](screenshots/unlock.png) | ![About](screenshots/about.png) |
+- The application is not code-signed with a commercial certificate, so Windows SmartScreen may
+  warn on first run. Updates, once installed, are verified against a private signing key before
+  they are ever applied.
+- Every change this tool makes is logged and reversible from **Safety & Undo** — nothing is
+  changed silently.
 
-The source code is not published here.
+## Developer
+
+[Mohamad Mohamad](https://www.mmouhamad.com/)
