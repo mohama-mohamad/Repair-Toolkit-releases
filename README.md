@@ -52,6 +52,16 @@ Tweak, service and startup entry is a plain on/off switch: on means applied, off
   Switching a tweak off undoes it.
 - **Services and startup programs as switches** — enable or disable any service or startup entry
   with one toggle, with Start/Stop and startup-type controls alongside for finer control.
+- **PowerShell** — a built-in console with 54 ready-made commands in groups (system, disk, network, security and more),
+  your own saved commands in groups you create, recent-command history you can clear, and a plain-text error view.
+  Every command typed is written to the PC's history.
+- **Restart Options** — restart straight into Windows Recovery, the BIOS/UEFI setup or Safe Mode (and back to a normal start),
+  plus power commands and start-up diagnostics.
+- **Find (Ctrl+K)** — jump to any page, fix, tweak or script by typing a few words.
+- **Safer by default** — a restore point is created before risky actions (marked with a warning sign), and
+  **Export diagnostics** saves a support file with the PC and user names removed.
+- **Command line** — `RepairToolkit.exe --list` and `--run <id>` run the built-in scripts without the window.
+- **Edge and Defender tools** — remove or reinstall Microsoft Edge, and turn Defender off by policy only while another antivirus protects the PC.
 - **Lock a Disk** — pick a disk or partition and press one button: read-only, writable, offline or online
   (through Windows `diskpart`, confirmed after each change). For an NTFS drive, **Protect files** stores
   the lock on the drive itself, so normal programs on other PCs — including most USB viruses — cannot
