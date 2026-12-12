@@ -32,13 +32,17 @@ Tweak, service and startup entry is a plain on/off switch: on means applied, off
 |:---:|:---:|
 | ![Safety & Undo](screenshots/safety.png) | ![Security](screenshots/security.png) |
 
-| Unlock a File | Quick Scripts |
+| Unlock a File | Lock a Disk |
 |:---:|:---:|
-| ![Unlock a File](screenshots/unlock.png) | ![Quick Scripts](screenshots/scripts.png) |
+| ![Unlock a File](screenshots/unlock.png) | ![Lock a Disk](screenshots/disklock.png) |
 
-| About |
-|:---:|
-| ![About](screenshots/about.png) |
+| Restart Options | PowerShell |
+|:---:|:---:|
+| ![Restart Options](screenshots/restart.png) | ![PowerShell](screenshots/powershell.png) |
+
+| Quick Scripts | About |
+|:---:|:---:|
+| ![Quick Scripts](screenshots/scripts.png) | ![About](screenshots/about.png) |
 
 ## Features
 
