@@ -44,7 +44,7 @@ Tweak, service and startup entry is a plain on/off switch: on means applied, off
 
 - **Backup and undo for every change** — the previous value is saved first, a journal records
   what changed and when, and **Undo all my changes** reverses everything in one step.
-- **Problems & Fixes by application** — specific, documented fixes for Autodesk, Office, Adobe,
+- **Problems & Fixes by application** — specific, documented fixes for Autodesk (including an installer that opens nothing), Office, Adobe,
   browsers, the Microsoft Store, printers and Windows itself, each with its own tab and one-click
   actions instead of a generic troubleshooter.
 - **Tweaks as switches** — System, Explorer, Taskbar, Privacy, Performance, Security and Desktop
@@ -52,6 +52,10 @@ Tweak, service and startup entry is a plain on/off switch: on means applied, off
   Switching a tweak off undoes it.
 - **Services and startup programs as switches** — enable or disable any service or startup entry
   with one toggle, with Start/Stop and startup-type controls alongside for finer control.
+- **Lock a Disk** — pick a disk or partition and press one button: read-only, writable, offline or online
+  (through Windows `diskpart`, confirmed after each change). For an NTFS drive, **Protect files** stores
+  the lock on the drive itself, so normal programs on other PCs — including most USB viruses — cannot
+  add, change or delete files on it. The system disk and the drive the program runs from are never touched.
 - **Unlock a File** — for a file or folder that refuses to delete, even after a restart: shows
   which program is holding it and can schedule its deletion for the next boot.
 - **Security & Windows Update controls** — real-time protection, memory integrity, driver-update
