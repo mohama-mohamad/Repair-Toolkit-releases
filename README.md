@@ -70,7 +70,7 @@ Tweak, service and startup entry is a plain on/off switch: on means applied, off
   **Export diagnostics** saves a support file with the PC and user names removed.
 - **Command line** — `RepairToolkit.exe --list` and `--run <id>` run the built-in scripts without the window.
 - **Edge and Defender tools** — remove or reinstall Microsoft Edge, and turn Defender off by policy only while another antivirus protects the PC.
-- **BitLocker** — turn drive encryption on or off, suspend and resume protection, and copy or save the recovery key.
+- **BitLocker** — turn drive encryption on or off, suspend and resume protection, and copy or save the recovery key, and unlock a locked drive with it.
 - **Lock a Disk** — pick a disk or partition and press one button: read-only, writable, offline or online
   (through Windows `diskpart`, confirmed after each change). For an NTFS drive, **Protect files** stores
   the lock on the drive itself, so normal programs on other PCs — including most USB viruses — cannot
