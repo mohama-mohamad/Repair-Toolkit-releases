@@ -63,6 +63,8 @@ Tweak, service and startup entry is a plain on/off switch: on means applied, off
 - **PowerShell** — a built-in console with 54 ready-made commands in groups (system, disk, network, security and more),
   your own saved commands in groups you create, recent-command history you can clear, and a plain-text error view.
   Every command typed is written to the PC's history.
+- **Windows troubleshooting** — fixes on Problems & Fixes for a flickering screen, a black screen after sign-in,
+  a Start menu that closes at once, and a search box that freezes or takes no typing.
 - **Restart Options** — restart straight into Windows Recovery, the BIOS/UEFI setup or Safe Mode (and back to a normal start),
   plus power commands and start-up diagnostics.
 - **Find (Ctrl+K)** — jump to any page, fix, tweak or script by typing a few words.
